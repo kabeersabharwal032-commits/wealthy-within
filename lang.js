@@ -43,12 +43,12 @@ const LANGS = {
     qb1: "Today's affirmation", qb2: 'My progress', qb3: 'Motivation', qb4: 'Scarcity mindset',
     chat_clear: 'Clear history',
     chat_welcome: 'Welcome. Ask me anything about your inner wealth journey.',
-    msg_saved: (n) => `${n} messages saved`,
+    msg_saved: (n) => n===1 ? '1 message saved' : n+' messages saved',
 
     /* ── JOURNAL ── */
     journal_title: 'Journal',
     journal_sub: 'Write your transformation into being',
-    journal_hint: 'To change the day, click on the box above.',
+    journal_hint: 'Day',
     journal_placeholder: 'What shifted in you today? What did you feel, notice, or release?',
     journal_save_btn: 'Save Entry',
     past_label: 'Past Entries',
@@ -104,6 +104,82 @@ const LANGS = {
     confirm_reset_sub: 'This will clear all completed days and journal entries. Your chat history with the Coach will remain. This cannot be undone.',
     confirm_reset_yes: 'Yes, Reset Everything',
     confirm_reset_cancel: 'Cancel',
+
+    /* ── LANDING ── */
+    landing_eyebrow: 'A 21-DAY INNER JOURNEY',
+    landing_headline: 'Wealth begins within.',
+    landing_sub: '21 days. One small practice a day. Understand your relationship with money — the fears, the beliefs, the quiet blocks — and begin to change it from inside.',
+    landing_tick1: '5–10 minutes a day', landing_tick2: 'Hindi + English', landing_tick3: 'Free to begin, no sign-up',
+    landing_week1: 'Week 1 · Inner Awareness', landing_week2: 'Week 2 · Shifting Beliefs', landing_week3: 'Week 3 · Embodying Wealth',
+    landing_creator: 'Created by Kabeer Sabharwal — singer, storyteller, and a fellow traveller on this path.',
+    landing_cta: 'BEGIN DAY 1 →',
+    landing_disclaimer: 'This is a mindset practice, not financial advice. No income is promised — the change begins with how you see.',
+    landing_skip: 'Already started? Go to your journey',
+    landing_privacy_link: 'Privacy & Disclaimer',
+
+    /* ── PRIVACY ── */
+    privacy_title: 'Privacy & Disclaimer',
+    privacy_data_h: 'Your data',
+    privacy_data_p: 'Your journal entries, progress and Coach conversations are saved in your own browser on your device. We do not have an account for you, and we cannot see your journal. If you clear your browser data or change devices, your journey data will be lost. Messages you send to the Coach or for a Personal Insight go to an AI service (Groq/Gemini) to create the reply. If you share your name/email for reminders, it is sent to the reminder service and used only for those reminders. If you send feedback, that message is sent to us through a feedback service.',
+    privacy_what_h: 'What this is',
+    privacy_what_p: 'Wealthy Within is a self-reflection and mindset practice. It is not financial advice, investment advice, therapy, or a promise of income. The Wealth Coach is an AI guide. For financial decisions, consult a qualified professional; for mental-health support, please reach out to a qualified professional or a trusted person.',
+    privacy_support_h: 'Support contributions',
+    privacy_support_p: 'Contributions via UPI are voluntary support for this free journey. They are not a purchase of a product or a guaranteed result.',
+    settings_privacy_title: 'Privacy & Disclaimer',
+    settings_privacy_sub: 'Your data, and what this journey is (and is not)',
+    upi_voluntary: 'Voluntary support — not a purchase.',
+
+    /* ── COACH FALLBACK / LIMIT ── */
+    coach_disclaimer: 'Your Wealth Coach is an AI guide for reflection. It is not financial advice or therapy.',
+    coach_fallback: (aff) => 'I could not connect just now — but your journey does not stop here. Sit with today\'s affirmation for a moment: “' + aff + '” Then try again.',
+    coach_retry: 'Try again',
+    coach_limit: 'You have reached today\'s limit of 20 Coach messages. Rest with today\'s practice — your Coach will be here tomorrow.',
+    coach_reflecting: 'Reflecting…',
+    insight_fallback: (practice) => 'Your personal insight could not connect just now. Return to today\'s practice itself — it holds the insight: ' + practice,
+    insight_connecting: '✨ Connecting to your inner wisdom...',
+    no_response: 'No response. Please try again.',
+    connection_error: 'Connection error. Please try again.',
+    clear_chat_confirm: 'Clear all chat history?',
+
+    /* ── HARDCODED STRINGS NOW LOCALISED ── */
+    settings_heading: 'Settings',
+    heat_map_label: '21-Day Map',
+    section_todays_practice: "Today's Practice",
+    section_personal_insight: 'Personal Insight',
+    upi_pay_any: 'Pay via any UPI app',
+    upi_copy: 'Copy', upi_copied: 'Copied!',
+    upi_copy_hint: 'Copy this ID → open GPay / PhonePe / Paytm → paste & pay',
+    upi_copied_toast: 'UPI ID copied! Paste it in your payment app 🙏',
+    upi_pay_title: 'Pay via UPI',
+    upi_choose_app: 'Choose your preferred app',
+    upi_other_app: 'Other UPI App',
+    cancel: 'Cancel',
+    install_ios_sub: 'Tap to see how to add to your iPhone',
+    ios_install_title: 'Install on iPhone',
+    ios_install_sub: 'In a few taps, add Wealthy Within to your home screen for instant access — just like a native app.',
+    ios_step1: 'Tap the Share icon at the bottom of Safari.',
+    ios_step2: 'Scroll down and tap Add to Home Screen.',
+    ios_step3: 'Tap Add in the top right. Done — the app is now on your home screen.',
+    got_it: 'Got it',
+    iap_title: 'Install Wealthy Within',
+    iap_sub: 'Add this app to your home screen for the best experience.',
+    iap_step: 'Tap the Share icon below, then select “Add to Home Screen”.',
+    ep_title: 'Day 1 Complete',
+    ep_sub: 'Join a community of people on the same journey — stay inspired, share your shifts, and keep the momentum going.',
+    ep_join: 'Join the Community',
+    ep_divider: 'or get reminders via email',
+    ep_email_label: 'Email address (optional)',
+    ep_name_ph: 'Your name (optional)',
+    ep_email_ph: 'your@email.com',
+    ep_btn: 'Get Email Reminders',
+    ep_skip: 'Maybe later',
+    ep_success: "You're in! See you tomorrow.",
+    ep_success_sub: 'Keep showing up — Day 2 awaits.',
+    ep_email_error: 'Please enter a valid email address.',
+    ep_saving: 'Saving...',
+    fb_msg_error: 'Please write a message before sending.',
+    fb_email_error: 'Please enter a valid email or leave it blank.',
+    fb_sending: 'Sending...',
   },
 
   hi: {
@@ -148,12 +224,12 @@ const LANGS = {
     qb1: 'आज की पुष्टि', qb2: 'मेरी प्रगति', qb3: 'प्रेरणा', qb4: 'कमी की मानसिकता',
     chat_clear: 'हिस्ट्री साफ़ करें',
     chat_welcome: 'स्वागत है। अपनी भीतरी समृद्धि यात्रा के बारे में कुछ भी पूछो।',
-    msg_saved: (n) => `${n} संदेश सेव हैं`,
+    msg_saved: (n) => n===1 ? '1 संदेश सेव है' : n+' संदेश सेव हैं',
 
     /* ── JOURNAL ── */
     journal_title: 'जर्नल',
     journal_sub: 'अपने बदलाव को लिखते हुए जीओ',
-    journal_hint: 'दिन बदलने के लिए ऊपर वाले बॉक्स पर क्लिक करो।',
+    journal_hint: 'दिन',
     journal_placeholder: 'आज तुममें क्या बदला? क्या महसूस किया, क्या देखा, क्या छोड़ा?',
     journal_save_btn: 'एंट्री सेव करें',
     past_label: 'पुरानी एंट्रीज़',
@@ -209,6 +285,82 @@ const LANGS = {
     confirm_reset_sub: 'इससे सभी पूरे किए हुए दिन और जर्नल एंट्रीज़ हट जाएंगी। कोच के साथ चैट हिस्ट्री बनी रहेगी। यह वापस नहीं होगा।',
     confirm_reset_yes: 'हां, सब रीसेट करो',
     confirm_reset_cancel: 'रद्द करो',
+
+    /* ── LANDING ── */
+    landing_eyebrow: '21 दिनों की आंतरिक यात्रा',
+    landing_headline: 'समृद्धि भीतर से शुरू होती है।',
+    landing_sub: '21 दिन। रोज़ एक छोटा अभ्यास। पैसे के साथ अपने रिश्ते को समझो — डर, मान्यताएँ, और वो खामोश रुकावटें — और उसे भीतर से बदलना शुरू करो।',
+    landing_tick1: 'रोज़ 5–10 मिनट', landing_tick2: 'हिंदी + English', landing_tick3: 'शुरुआत मुफ़्त, साइन-अप नहीं',
+    landing_week1: 'सप्ताह 1 · आंतरिक जागरूकता', landing_week2: 'सप्ताह 2 · मान्यताओं का बदलाव', landing_week3: 'सप्ताह 3 · समृद्धि को जीना',
+    landing_creator: 'बनाया है कबीर सबरवाल ने — गायक, कहानीकार, और इस रास्ते का एक साथी यात्री।',
+    landing_cta: 'दिन 1 शुरू करो →',
+    landing_disclaimer: 'यह मन की साधना है, वित्तीय सलाह नहीं। आय का कोई वादा नहीं — बदलाव देखने के ढंग से शुरू होता है।',
+    landing_skip: 'पहले से शुरू किया है? अपनी यात्रा पर जाओ',
+    landing_privacy_link: 'गोपनीयता और अस्वीकरण',
+
+    /* ── PRIVACY ── */
+    privacy_title: 'गोपनीयता और अस्वीकरण',
+    privacy_data_h: 'आपका डेटा',
+    privacy_data_p: 'आपकी डायरी, प्रगति और मार्गदर्शक से बातचीत आपके अपने ब्राउज़र में, आपके डिवाइस पर सहेजी जाती है। आपका कोई खाता हमारे पास नहीं है, और हम आपकी डायरी नहीं देख सकते। ब्राउज़र डेटा साफ़ करने या डिवाइस बदलने पर यात्रा का डेटा खो जाएगा। मार्गदर्शक या निजी अंतर्दृष्टि के लिए भेजे गए संदेश जवाब बनाने के लिए AI सेवा (Groq/Gemini) तक जाते हैं। रिमाइंडर के लिए नाम/ईमेल दिया है तो वह रिमाइंडर सेवा तक जाता है और सिर्फ़ रिमाइंडर के लिए उपयोग होता है। फ़ीडबैक भेजने पर वह संदेश फ़ीडबैक सेवा के ज़रिए हम तक आता है।',
+    privacy_what_h: 'यह क्या है',
+    privacy_what_p: 'Wealthy Within आत्म-चिंतन और मन की साधना है। यह वित्तीय सलाह, निवेश सलाह, इलाज, या आय का वादा नहीं है। मार्गदर्शक एक AI है। वित्तीय फ़ैसलों के लिए योग्य विशेषज्ञ से सलाह लें; मानसिक स्वास्थ्य सहायता के लिए योग्य विशेषज्ञ या किसी विश्वसनीय व्यक्ति से संपर्क करें।',
+    privacy_support_h: 'सहयोग राशि',
+    privacy_support_p: 'UPI से दी गई राशि इस मुफ़्त यात्रा के लिए स्वेच्छा से सहयोग है। यह किसी उत्पाद या निश्चित परिणाम की खरीद नहीं है।',
+    settings_privacy_title: 'गोपनीयता और अस्वीकरण',
+    settings_privacy_sub: 'आपका डेटा, और यह यात्रा क्या है (और क्या नहीं)',
+    upi_voluntary: 'स्वेच्छा से सहयोग — यह खरीद नहीं है।',
+
+    /* ── COACH FALLBACK / LIMIT ── */
+    coach_disclaimer: 'आपका वेल्थ कोच एक AI मार्गदर्शक है — आत्म-चिंतन के लिए। यह वित्तीय सलाह या इलाज नहीं है।',
+    coach_fallback: (aff) => 'अभी जुड़ नहीं पाया — लेकिन आपकी यात्रा यहाँ नहीं रुकती। कुछ पल आज की पुष्टि के साथ बैठो: “' + aff + '” फिर दोबारा कोशिश करो।',
+    coach_retry: 'दोबारा कोशिश करो',
+    coach_limit: 'आज के 20 कोच संदेशों की सीमा पूरी हो गई है। आज के अभ्यास के साथ विश्राम करो — आपका मार्गदर्शक कल फिर यहाँ होगा।',
+    coach_reflecting: 'सोच रहा है…',
+    insight_fallback: (practice) => 'आपकी निजी अंतर्दृष्टि अभी जुड़ नहीं पाई। आज के अभ्यास पर ही लौटो — अंतर्दृष्टि उसी में है: ' + practice,
+    insight_connecting: '✨ आपकी भीतरी बुद्धि से जुड़ रहा है...',
+    no_response: 'कोई जवाब नहीं मिला। कृपया दोबारा कोशिश करो।',
+    connection_error: 'जुड़ने में समस्या हुई। कृपया दोबारा कोशिश करो।',
+    clear_chat_confirm: 'सारी चैट हिस्ट्री साफ़ करें?',
+
+    /* ── HARDCODED STRINGS NOW LOCALISED ── */
+    settings_heading: 'सेटिंग्स',
+    heat_map_label: '21-दिन का नक्शा',
+    section_todays_practice: 'आज का अभ्यास',
+    section_personal_insight: 'निजी अंतर्दृष्टि',
+    upi_pay_any: 'किसी भी UPI ऐप से भुगतान करें',
+    upi_copy: 'कॉपी करें', upi_copied: 'कॉपी हो गया!',
+    upi_copy_hint: 'यह ID कॉपी करो → GPay / PhonePe / Paytm खोलो → पेस्ट करके भुगतान करो',
+    upi_copied_toast: 'UPI ID कॉपी हो गई! अपने पेमेंट ऐप में पेस्ट करो 🙏',
+    upi_pay_title: 'UPI से भुगतान करें',
+    upi_choose_app: 'अपना पसंदीदा ऐप चुनो',
+    upi_other_app: 'अन्य UPI ऐप',
+    cancel: 'रद्द करो',
+    install_ios_sub: 'अपने iPhone पर जोड़ने का तरीका देखने के लिए टैप करो',
+    ios_install_title: 'iPhone पर इंस्टॉल करें',
+    ios_install_sub: 'कुछ ही टैप में Wealthy Within को अपनी होम स्क्रीन पर जोड़ो — बिल्कुल असली ऐप की तरह, तुरंत एक्सेस के लिए।',
+    ios_step1: 'Safari के नीचे Share आइकन पर टैप करो।',
+    ios_step2: 'नीचे स्क्रॉल करके Add to Home Screen पर टैप करो।',
+    ios_step3: 'ऊपर दाएँ Add पर टैप करो। हो गया — ऐप अब तुम्हारी होम स्क्रीन पर है।',
+    got_it: 'समझ गया',
+    iap_title: 'Wealthy Within इंस्टॉल करें',
+    iap_sub: 'सबसे अच्छे अनुभव के लिए इस ऐप को अपनी होम स्क्रीन पर जोड़ो।',
+    iap_step: 'नीचे Share आइकन पर टैप करो, फिर “Add to Home Screen” चुनो।',
+    ep_title: 'दिन 1 पूरा हुआ',
+    ep_sub: 'उसी यात्रा पर चल रहे लोगों के समुदाय से जुड़ो — प्रेरणा बनाए रखो, अपने बदलाव साझा करो, और गति जारी रखो।',
+    ep_join: 'समुदाय से जुड़ो',
+    ep_divider: 'या ईमेल से रिमाइंडर पाओ',
+    ep_email_label: 'ईमेल पता (वैकल्पिक)',
+    ep_name_ph: 'तुम्हारा नाम (वैकल्पिक)',
+    ep_email_ph: 'तुम्हारा@email.com',
+    ep_btn: 'ईमेल रिमाइंडर पाओ',
+    ep_skip: 'शायद बाद में',
+    ep_success: 'तुम जुड़ गए! कल मिलते हैं।',
+    ep_success_sub: 'आते रहो — दिन 2 तुम्हारा इंतज़ार कर रहा है।',
+    ep_email_error: 'कृपया सही ईमेल पता डालो।',
+    ep_saving: 'सेव हो रहा है...',
+    fb_msg_error: 'भेजने से पहले कृपया संदेश लिखो।',
+    fb_email_error: 'कृपया सही ईमेल डालो या खाली छोड़ दो।',
+    fb_sending: 'भेजा जा रहा है...',
   }
 };
 
@@ -257,6 +409,11 @@ function getDays() {
 }
 
 function applyLang() {
+  /* Generic localised elements */
+  document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.getAttribute('data-i18n')); });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.getAttribute('data-i18n-ph')); });
+  document.documentElement.lang = currentLang === 'hi' ? 'hi' : 'en';
+
   /* NAV */
   const navLabels = document.querySelectorAll('.nav-label');
   const keys = ['nav_home','nav_coach','nav_journal','nav_stats'];

@@ -8,9 +8,14 @@
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
 <meta name="apple-mobile-web-app-title" content="Wealthy Within"/>
-<meta name="description" content="Wealthy Within - 21-Day Inner Wealth Journey by Kabeer Sabharwal"/>
+<meta name="description" content="A free 21-day journey to understand and transform your relationship with money. One small practice a day, in Hindi and English."/>
+<meta property="og:title" content="Wealthy Within — 21 Days to Inner Abundance"/>
+<meta property="og:description" content="One small practice a day. Hindi + English. Free to begin, no sign-up."/>
+<meta property="og:image" content="https://wealthy-within.pages.dev/og-image.png"/>
+<meta property="og:type" content="website"/>
+<meta name="twitter:card" content="summary_large_image"/>
 <link rel="apple-touch-icon" href="/icons/icon-192.png"/>
-<title>Wealthy Within</title>
+<title>Wealthy Within — 21 Days to Inner Abundance</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
@@ -19,7 +24,7 @@
   --bg:#07050f;--bg2:#0e0b1a;--bg3:#161224;--bg4:#1e1830;--bg5:#251f3a;
   --gold:#c9913d;--gold2:#e8b86d;--gold3:#f5d08a;--gold4:#7a5520;--gold5:#3d2a0e;
   --rose:#c4687a;--rose2:#e8899a;--violet:#7c5cbf;--violet2:#a07ed6;--teal:#3da89c;--teal2:#5ecdc0;
-  --text:#f0e8d5;--text2:#d6ccb8;--muted:#6e6356;--muted2:#9e9080;
+  --text:#f0e8d5;--text2:#d6ccb8;--muted:#a89a86;--muted2:#c4b6a2;
   --border:rgba(201,145,61,0.1);--border2:rgba(201,145,61,0.22);--border3:rgba(201,145,61,0.4);
   --grad-main:linear-gradient(135deg,#07050f 0%,#0e0918 30%,#120a1e 60%,#0a0e18 100%);
   --grad-gold:linear-gradient(135deg,var(--gold4),var(--gold),var(--gold3));
@@ -35,17 +40,17 @@ body{font-family:var(--fb);color:var(--text);display:flex;flex-direction:column;
 body::before{content:'';position:fixed;inset:0;z-index:0;background:var(--grad-main);}
 body::after{
   content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
-  background:radial-gradient(ellipse 80% 50% at 20% 10%,rgba(124,92,191,0.12) 0%,transparent 60%),radial-gradient(ellipse 60% 40% at 85% 80%,rgba(196,104,122,0.1) 0%,transparent 60%),radial-gradient(ellipse 50% 60% at 50% 50%,rgba(61,168,156,0.05) 0%,transparent 70%);
+  background:radial-gradient(ellipse 80% 50% at 20% 10%,rgba(124,92,191,0.06) 0%,transparent 60%),radial-gradient(ellipse 60% 40% at 85% 80%,rgba(196,104,122,0.05) 0%,transparent 60%),radial-gradient(ellipse 50% 60% at 50% 50%,rgba(61,168,156,0.025) 0%,transparent 70%);
   animation:auroraShift 18s ease-in-out infinite alternate;
 }
 @keyframes auroraShift{
-  0%{background:radial-gradient(ellipse 80% 50% at 20% 10%,rgba(124,92,191,0.12) 0%,transparent 60%),radial-gradient(ellipse 60% 40% at 85% 80%,rgba(196,104,122,0.1) 0%,transparent 60%),radial-gradient(ellipse 50% 60% at 50% 50%,rgba(61,168,156,0.05) 0%,transparent 70%);}
-  50%{background:radial-gradient(ellipse 70% 60% at 70% 20%,rgba(124,92,191,0.1) 0%,transparent 60%),radial-gradient(ellipse 80% 40% at 10% 70%,rgba(196,104,122,0.08) 0%,transparent 60%),radial-gradient(ellipse 60% 50% at 60% 60%,rgba(61,168,156,0.07) 0%,transparent 70%);}
-  100%{background:radial-gradient(ellipse 60% 80% at 30% 30%,rgba(61,168,156,0.08) 0%,transparent 60%),radial-gradient(ellipse 70% 50% at 80% 10%,rgba(201,145,61,0.06) 0%,transparent 60%),radial-gradient(ellipse 80% 60% at 40% 80%,rgba(124,92,191,0.1) 0%,transparent 70%);}
+  0%{background:radial-gradient(ellipse 80% 50% at 20% 10%,rgba(124,92,191,0.06) 0%,transparent 60%),radial-gradient(ellipse 60% 40% at 85% 80%,rgba(196,104,122,0.05) 0%,transparent 60%),radial-gradient(ellipse 50% 60% at 50% 50%,rgba(61,168,156,0.025) 0%,transparent 70%);}
+  50%{background:radial-gradient(ellipse 70% 60% at 70% 20%,rgba(124,92,191,0.05) 0%,transparent 60%),radial-gradient(ellipse 80% 40% at 10% 70%,rgba(196,104,122,0.04) 0%,transparent 60%),radial-gradient(ellipse 60% 50% at 60% 60%,rgba(61,168,156,0.035) 0%,transparent 70%);}
+  100%{background:radial-gradient(ellipse 60% 80% at 30% 30%,rgba(61,168,156,0.04) 0%,transparent 60%),radial-gradient(ellipse 70% 50% at 80% 10%,rgba(201,145,61,0.03) 0%,transparent 60%),radial-gradient(ellipse 80% 60% at 40% 80%,rgba(124,92,191,0.05) 0%,transparent 70%);}
 }
-#particle-canvas{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:0.7;}
-.screen{display:none;flex-direction:column;height:100%;overflow:hidden;position:relative;z-index:2;}
-.screen.active{display:flex;animation:fadeUp 0.5s var(--ease) both;}
+#particle-canvas{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:0.35;}
+.screen{display:none;flex-direction:column;height:100%;overflow:hidden;position:relative;z-index:2;width:100%;max-width:560px;margin:0 auto;}
+.screen.active{display:flex;animation:fadeUp 0.25s var(--ease) both;}
 .scroll{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;scroll-behavior:smooth;}
 .scroll::-webkit-scrollbar{width:2px;}
 .scroll::-webkit-scrollbar-thumb{background:var(--gold4);border-radius:2px;}
@@ -115,9 +120,9 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
 /* ── HOME TOP ── */
 .home-top{padding:48px 28px 18px;text-align:center;flex-shrink:0;position:relative;overflow:visible;}
 .orb-wrap{position:relative;width:96px;height:96px;margin:0 auto 20px;perspective:400px;}
-.orb-halo{position:absolute;inset:-18px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0%,rgba(201,145,61,0.15) 25%,rgba(124,92,191,0.1) 50%,rgba(196,104,122,0.12) 75%,transparent 100%);animation:orbSpin 12s linear infinite;filter:blur(6px);}
+.orb-halo{position:absolute;inset:-18px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0%,rgba(201,145,61,0.15) 25%,rgba(124,92,191,0.05) 50%,rgba(196,104,122,0.12) 75%,transparent 100%);animation:orbSpin 12s linear infinite;filter:blur(6px);}
 .orb-halo2{position:absolute;inset:-8px;border-radius:50%;border:1px dashed rgba(201,145,61,0.2);animation:orbSpin 20s linear infinite reverse;}
-.logo-ring{width:96px;height:96px;border-radius:50%;border:1px solid rgba(201,145,61,0.35);display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 38% 38%,rgba(201,145,61,0.18) 0%,rgba(124,92,191,0.1) 50%,rgba(7,5,15,0.9) 100%);position:relative;z-index:1;box-shadow:0 0 50px rgba(201,145,61,0.2),0 0 100px rgba(124,92,191,0.1),inset 0 0 40px rgba(201,145,61,0.08);animation:logoFloat 6s ease-in-out infinite;}
+.logo-ring{width:96px;height:96px;border-radius:50%;border:1px solid rgba(201,145,61,0.35);display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 38% 38%,rgba(201,145,61,0.18) 0%,rgba(124,92,191,0.05) 50%,rgba(7,5,15,0.9) 100%);position:relative;z-index:1;box-shadow:0 0 50px rgba(201,145,61,0.2),0 0 100px rgba(124,92,191,0.05),inset 0 0 40px rgba(201,145,61,0.08);animation:logoFloat 6s ease-in-out infinite;}
 .logo-ring svg{width:44px;height:44px;filter:drop-shadow(0 0 8px rgba(201,145,61,0.5));}
 @keyframes orbSpin{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
 @keyframes logoFloat{0%,100%{transform:translateY(0) rotateX(0deg);}50%{transform:translateY(-7px) rotateX(4deg);}}
@@ -152,13 +157,13 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
 .days-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;padding:0 16px 28px;}
 @media(min-width:480px){.days-grid{grid-template-columns:repeat(4,1fr);gap:11px;padding:0 20px 28px;}}
 @media(min-width:768px){.days-grid{grid-template-columns:repeat(7,1fr);gap:11px;max-width:720px;margin:0 auto;padding:0 22px 28px;}}
-.day-card{border-radius:var(--radius2);padding:14px 11px 12px;cursor:pointer;border:1px solid rgba(255,255,255,0.05);background:var(--grad-card);position:relative;min-height:88px;display:flex;flex-direction:column;justify-content:space-between;transition:all 0.35s var(--ease);overflow:hidden;animation:cardRise 0.6s var(--ease) both;transform-style:preserve-3d;perspective:500px;box-shadow:0 4px 20px rgba(0,0,0,0.3),inset 0 1px 0 rgba(255,255,255,0.04);}
+.day-card{border-radius:var(--radius2);padding:14px 11px 12px;cursor:pointer;border:1px solid rgba(255,255,255,0.05);background:var(--grad-card);position:relative;min-height:88px;display:flex;flex-direction:column;justify-content:space-between;transition:all 0.35s var(--ease);overflow:hidden;animation:cardRise 0.3s var(--ease) both;transform-style:preserve-3d;perspective:500px;box-shadow:0 4px 20px rgba(0,0,0,0.3),inset 0 1px 0 rgba(255,255,255,0.04);}
 .day-card::before{content:'';position:absolute;inset:0;opacity:0;background:linear-gradient(135deg,rgba(201,145,61,0.1) 0%,rgba(124,92,191,0.06) 100%);transition:opacity 0.35s;}
 .day-card:hover{border-color:var(--border2);transform:translateY(-5px) rotateX(5deg) rotateY(-2deg);box-shadow:0 20px 50px rgba(0,0,0,0.5),0 0 0 1px rgba(201,145,61,0.12),inset 0 1px 0 rgba(255,255,255,0.07);}
 .day-card:hover::before{opacity:1;}
 .day-card:active{transform:scale(0.96);transition-duration:0.1s;}
 .day-card.done{border-color:rgba(201,145,61,0.3);background:linear-gradient(145deg,rgba(40,30,16,0.9) 0%,rgba(20,14,8,0.95) 100%);box-shadow:0 4px 24px rgba(201,145,61,0.1),inset 0 1px 0 rgba(201,145,61,0.12);}
-.day-card.done::before{background:linear-gradient(135deg,rgba(201,145,61,0.12) 0%,rgba(61,168,156,0.05) 100%);opacity:1;}
+.day-card.done::before{background:linear-gradient(135deg,rgba(201,145,61,0.12) 0%,rgba(61,168,156,0.025) 100%);opacity:1;}
 .day-card.done::after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(245,208,138,0.07) 50%,transparent 70%);animation:cardShimmer 4s ease-in-out infinite;}
 .day-card.locked{cursor:not-allowed;opacity:0.42;filter:grayscale(0.5);}
 .day-card.locked:hover{transform:none;border-color:rgba(255,255,255,0.05);}
@@ -208,7 +213,7 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
 .ai-btn{margin-top:10px;width:100%;padding:14px;border-radius:11px;border:1px solid var(--border2);background:linear-gradient(135deg,rgba(201,145,61,0.08),rgba(124,92,191,0.05));color:var(--gold2);font-size:10px;cursor:pointer;font-family:var(--fb);font-weight:600;letter-spacing:2px;text-transform:uppercase;transition:all 0.3s var(--ease);position:relative;overflow:hidden;}
 .ai-btn::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(201,145,61,0.1),transparent);transform:translateX(-100%);transition:transform 0.6s;}
 .ai-btn:hover:not(:disabled)::before{transform:translateX(100%);}
-.ai-btn:hover:not(:disabled){background:linear-gradient(135deg,rgba(201,145,61,0.15),rgba(124,92,191,0.1));border-color:var(--border3);transform:translateY(-1px);}
+.ai-btn:hover:not(:disabled){background:linear-gradient(135deg,rgba(201,145,61,0.15),rgba(124,92,191,0.05));border-color:var(--border3);transform:translateY(-1px);}
 .ai-btn:disabled{opacity:0.35;cursor:not-allowed;}
 .complete-btn{width:100%;padding:18px;border-radius:var(--radius2);border:none;cursor:pointer;font-family:var(--fb);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:700;transition:all 0.35s var(--ease);margin-top:16px;position:relative;overflow:hidden;}
 .complete-btn::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.12),transparent);transform:translateX(-100%);transition:transform 0.7s;}
@@ -223,7 +228,7 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
 /* CHAT */
 .chat-area{padding:12px 18px 8px;display:flex;flex-direction:column;gap:12px;}
 .msg{max-width:85%;padding:14px 17px;border-radius:18px;font-size:14.5px;line-height:1.85;font-weight:300;animation:msgIn 0.4s var(--ease-bounce) both;}
-.msg.user{background:linear-gradient(135deg,rgba(201,145,61,0.14),rgba(201,145,61,0.06));border:1px solid var(--border2);align-self:flex-end;color:var(--text);border-bottom-right-radius:4px;box-shadow:0 4px 20px rgba(201,145,61,0.1);}
+.msg.user{background:linear-gradient(135deg,rgba(201,145,61,0.14),rgba(201,145,61,0.03));border:1px solid var(--border2);align-self:flex-end;color:var(--text);border-bottom-right-radius:4px;box-shadow:0 4px 20px rgba(201,145,61,0.1);}
 .msg.ai{background:rgba(14,11,26,0.8);border:1px solid rgba(255,255,255,0.07);align-self:flex-start;color:var(--text2);border-bottom-left-radius:4px;box-shadow:0 4px 20px rgba(0,0,0,0.3);}
 .msg.loading{color:var(--muted);font-style:italic;opacity:0.6;}
 .chat-hd{display:flex;align-items:center;justify-content:space-between;padding:0 18px 8px;flex-shrink:0;}
@@ -275,7 +280,7 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
 .heat-grid{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;}
 .heat-cell{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:600;border:1px solid;cursor:pointer;transition:all 0.25s var(--ease);}
 .heat-cell:hover{transform:scale(1.14) translateY(-2px);}
-.heat-cell.done{border-color:rgba(201,145,61,0.45);background:linear-gradient(135deg,rgba(201,145,61,0.15),rgba(61,168,156,0.07));color:var(--gold3);box-shadow:0 2px 12px rgba(201,145,61,0.15);}
+.heat-cell.done{border-color:rgba(201,145,61,0.45);background:linear-gradient(135deg,rgba(201,145,61,0.15),rgba(61,168,156,0.035));color:var(--gold3);box-shadow:0 2px 12px rgba(201,145,61,0.15);}
 .heat-cell:not(.done){border-color:rgba(255,255,255,0.06);background:rgba(14,11,26,0.7);color:var(--muted);}
 
 /* SETTINGS CARD (Stats) */
@@ -288,7 +293,7 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
 .settings-row:active{background:rgba(201,145,61,0.08);}
 .settings-row.danger:hover{background:rgba(196,104,122,0.07);}
 .settings-icon{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,rgba(201,145,61,0.22) 0%,rgba(245,208,138,0.14) 60%,rgba(124,92,191,0.10) 100%);border:1px solid rgba(201,145,61,0.38);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--gold2);box-shadow:0 2px 10px rgba(201,145,61,0.12),inset 0 1px 0 rgba(255,255,255,0.08);}
-.settings-row.danger .settings-icon{background:rgba(196,104,122,0.08);border-color:rgba(196,104,122,0.22);color:var(--rose2);}
+.settings-row.danger .settings-icon{background:rgba(196,104,122,0.04);border-color:rgba(196,104,122,0.22);color:var(--rose2);}
 .settings-icon svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
 .settings-text{flex:1;min-width:0;}
 .settings-title{font-size:14px;color:var(--text);font-weight:500;margin-bottom:3px;letter-spacing:0.2px;}
@@ -300,9 +305,9 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
 /* CONFIRM / INSTALL MODALS */
 .confirm-overlay{position:fixed;inset:0;z-index:250;background:rgba(4,3,8,0.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;pointer-events:none;transition:opacity 0.3s var(--ease);}
 .confirm-overlay.open{opacity:1;pointer-events:all;}
-.confirm-sheet{width:100%;max-width:380px;background:linear-gradient(160deg,#1a1230 0%,#0e0b1a 100%);border-radius:22px;border:1px solid var(--border2);padding:30px 26px 22px;text-align:center;transform:translateY(20px) scale(0.96);transition:transform 0.4s var(--ease-bounce);box-shadow:0 20px 60px rgba(0,0,0,0.6),0 0 0 1px rgba(201,145,61,0.06);}
+.confirm-sheet{width:100%;max-width:380px;background:linear-gradient(160deg,#1a1230 0%,#0e0b1a 100%);border-radius:22px;border:1px solid var(--border2);padding:30px 26px 22px;text-align:center;transform:translateY(20px) scale(0.96);transition:transform 0.4s var(--ease-bounce);box-shadow:0 20px 60px rgba(0,0,0,0.6),0 0 0 1px rgba(201,145,61,0.03);}
 .confirm-overlay.open .confirm-sheet{transform:translateY(0) scale(1);}
-.confirm-icon{width:56px;height:56px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;background:rgba(196,104,122,0.1);border:1px solid rgba(196,104,122,0.25);color:var(--rose2);}
+.confirm-icon{width:56px;height:56px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;background:rgba(196,104,122,0.05);border:1px solid rgba(196,104,122,0.25);color:var(--rose2);}
 .confirm-icon.gold{background:rgba(201,145,61,0.1);border-color:rgba(201,145,61,0.3);color:var(--gold2);}
 .confirm-icon svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
 .confirm-title{font-family:var(--fd);font-size:24px;font-weight:600;color:var(--text);margin-bottom:8px;line-height:1.15;}
@@ -359,10 +364,10 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
 /* Email section label */
 .ep-email-label{font-size:11px;color:var(--muted2);font-weight:400;margin-bottom:8px;display:block;letter-spacing:0.3px;}
 .ep-input{width:100%;background:rgba(255,255,255,0.04);border:1px solid rgba(201,145,61,0.15);border-radius:10px;padding:12px 14px;color:var(--text);font-family:var(--fb);font-size:14px;outline:none;margin-bottom:10px;transition:border-color 0.25s,box-shadow 0.25s;}
-.ep-input:focus{border-color:rgba(201,145,61,0.35);box-shadow:0 0 0 3px rgba(201,145,61,0.06);}
+.ep-input:focus{border-color:rgba(201,145,61,0.35);box-shadow:0 0 0 3px rgba(201,145,61,0.03);}
 .ep-input::placeholder{color:var(--muted);}
 .ep-btn{width:100%;padding:13px;border-radius:12px;border:1px solid rgba(201,145,61,0.25);background:linear-gradient(135deg,rgba(201,145,61,0.1),rgba(124,92,191,0.06));color:var(--gold2);font-family:var(--fb);font-size:11px;letter-spacing:2px;font-weight:700;text-transform:uppercase;cursor:pointer;margin-bottom:8px;transition:all 0.25s var(--ease);}
-.ep-btn:hover{background:linear-gradient(135deg,rgba(201,145,61,0.18),rgba(124,92,191,0.1));border-color:rgba(201,145,61,0.4);}
+.ep-btn:hover{background:linear-gradient(135deg,rgba(201,145,61,0.18),rgba(124,92,191,0.05));border-color:rgba(201,145,61,0.4);}
 .ep-skip{width:100%;padding:10px;border-radius:10px;border:none;background:none;color:var(--muted);font-size:12px;cursor:pointer;font-family:var(--fb);transition:color 0.2s;}
 .ep-skip:hover{color:var(--muted2);}
 
@@ -395,7 +400,7 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
 @keyframes msgIn{from{opacity:0;transform:translateY(10px) scale(0.96);}to{opacity:1;transform:translateY(0) scale(1);}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important;}}
 @media(min-width:768px){.home-top h1{font-size:56px;}.msg{max-width:70%;}.modal-sheet{border-radius:24px;margin-bottom:20px;max-height:85vh;}}
-@media(min-width:1024px){.days-grid{max-width:920px;grid-template-columns:repeat(7,1fr);}.chat-area{max-width:700px;margin:0 auto;width:100%;}}
+@media(min-width:1024px){.days-grid{max-width:560px;}.chat-area{max-width:560px;margin:0 auto;width:100%;}}
 
 
 
@@ -558,11 +563,93 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
 }
 #lang-toggle:hover{background:rgba(20,15,35,0.88);border-color:rgba(201,145,61,0.5);box-shadow:0 4px 18px rgba(201,145,61,0.2);}
 #lang-toggle:active{transform:scale(0.92);}
+
+/* ── LANDING (first visit) ── */
+#landing{position:fixed;inset:0;z-index:40;overflow-y:auto;-webkit-overflow-scrolling:touch;background:radial-gradient(ellipse 80% 45% at 50% 0%,rgba(124,92,191,0.10) 0%,transparent 60%),linear-gradient(180deg,#0b0716 0%,#07050f 100%);display:none;}
+#landing.open{display:block;animation:fadeUp 0.25s var(--ease) both;}
+.landing-inner{max-width:560px;margin:0 auto;padding:calc(44px + env(safe-area-inset-top)) 28px calc(32px + env(safe-area-inset-bottom));text-align:center;}
+.landing-mark{font-size:26px;color:#f5c842;letter-spacing:6px;margin-bottom:14px;text-shadow:0 0 24px rgba(245,200,66,0.55);}
+.landing-eyebrow{font-size:10px;font-weight:600;letter-spacing:3.5px;text-transform:uppercase;color:var(--gold2);margin-bottom:14px;}
+html[lang='hi'] .landing-eyebrow{letter-spacing:0.5px;font-size:12px;}
+.landing-headline{font-family:var(--fd);font-size:clamp(38px,10vw,52px);font-weight:600;line-height:1.05;color:var(--text);margin-bottom:16px;}
+.landing-sub{font-size:15px;line-height:1.75;color:var(--text2);font-weight:300;margin-bottom:22px;}
+.landing-ticks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:22px;}
+.landing-tick{font-size:12px;color:var(--gold3);border:1px solid var(--border2);border-radius:20px;padding:7px 14px;background:rgba(201,145,61,0.07);}
+.landing-tick::before{content:'✓ ';color:var(--gold2);}
+.landing-weeks{display:flex;flex-direction:column;gap:8px;margin-bottom:22px;}
+.landing-week{font-size:13px;color:var(--text2);border:1px solid rgba(255,255,255,0.06);border-radius:var(--radius2);padding:11px 16px;background:rgba(14,11,26,0.8);font-weight:300;}
+.landing-creator{font-family:var(--fd);font-style:italic;font-size:16px;line-height:1.6;color:var(--gold2);margin-bottom:24px;}
+.landing-cta{width:100%;padding:18px;border-radius:var(--radius2);border:none;cursor:pointer;background:linear-gradient(135deg,var(--gold4),var(--gold),var(--gold3));color:var(--bg);font-family:var(--fb);font-size:12px;letter-spacing:2.5px;font-weight:700;text-transform:uppercase;box-shadow:0 4px 22px rgba(201,145,61,0.3);transition:transform 0.25s var(--ease),box-shadow 0.3s;}
+.landing-cta:hover{transform:translateY(-2px);box-shadow:var(--shadow-gold);}
+.landing-disclaimer{font-size:11.5px;line-height:1.65;color:var(--muted2);font-weight:300;margin-top:16px;}
+.landing-links{margin-top:14px;display:flex;flex-direction:column;gap:6px;}
+.landing-link{background:none;border:none;color:var(--muted2);font-size:12.5px;cursor:pointer;font-family:var(--fb);padding:6px;text-decoration:underline;text-underline-offset:3px;}
+.landing-link:hover{color:var(--gold2);}
+
+/* ── PRIVACY OVERLAY ── */
+#privacy-overlay{position:fixed;inset:0;z-index:45;background:#07050f;opacity:0;pointer-events:none;transition:opacity 0.3s var(--ease);overflow-y:auto;-webkit-overflow-scrolling:touch;}
+#privacy-overlay.open{opacity:1;pointer-events:all;}
+#privacy-overlay .about-close{right:auto;left:16px;}
+.privacy-inner{max-width:560px;margin:0 auto;padding:calc(72px + env(safe-area-inset-top)) 26px calc(48px + env(safe-area-inset-bottom));}
+.privacy-inner h2{font-family:var(--fd);font-size:clamp(30px,8vw,40px);font-weight:600;color:var(--text);margin-bottom:26px;line-height:1.1;}
+.privacy-inner h3{font-family:var(--fd);font-size:22px;font-weight:600;color:#f5c842;margin:26px 0 10px;}
+.privacy-inner p{font-size:14.5px;line-height:1.85;color:var(--text2);font-weight:300;}
+
+/* ── COACH DISCLAIMER + RETRY ── */
+.coach-disclaimer{padding:8px 18px 2px;font-size:11px;line-height:1.55;color:var(--muted2);font-weight:300;text-align:center;flex-shrink:0;}
+.retry-btn{display:block;margin-top:10px;padding:9px 18px;border-radius:18px;border:1px solid var(--border2);background:rgba(201,145,61,0.08);color:var(--gold2);font-family:var(--fb);font-size:12px;font-weight:600;cursor:pointer;}
+.retry-btn:hover{background:rgba(201,145,61,0.16);}
+.j-day-label{font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:8px;}
+.upi-voluntary{font-size:11.5px;color:var(--muted2);font-weight:300;text-align:center;margin:-4px 0 12px;}
 </style>
 </head>
 <body>
 <canvas id="particle-canvas"></canvas>
 <button id="lang-toggle" onclick="setLang(currentLang==='en'?'hi':'en')" aria-label="Toggle language">हि</button>
+
+<!-- LANDING (first visit only) -->
+<div id="landing" role="dialog" aria-modal="true" aria-labelledby="landing-headline">
+  <div class="landing-inner">
+    <div class="landing-mark" aria-hidden="true">✦</div>
+    <div class="landing-eyebrow" data-i18n="landing_eyebrow">A 21-DAY INNER JOURNEY</div>
+    <h1 class="landing-headline" id="landing-headline" data-i18n="landing_headline">Wealth begins within.</h1>
+    <p class="landing-sub" data-i18n="landing_sub">21 days. One small practice a day. Understand your relationship with money — the fears, the beliefs, the quiet blocks — and begin to change it from inside.</p>
+    <div class="landing-ticks">
+      <span class="landing-tick" data-i18n="landing_tick1">5–10 minutes a day</span>
+      <span class="landing-tick" data-i18n="landing_tick2">Hindi + English</span>
+      <span class="landing-tick" data-i18n="landing_tick3">Free to begin, no sign-up</span>
+    </div>
+    <div class="landing-weeks">
+      <div class="landing-week" data-i18n="landing_week1">Week 1 · Inner Awareness</div>
+      <div class="landing-week" data-i18n="landing_week2">Week 2 · Shifting Beliefs</div>
+      <div class="landing-week" data-i18n="landing_week3">Week 3 · Embodying Wealth</div>
+    </div>
+    <p class="landing-creator" data-i18n="landing_creator">Created by Kabeer Sabharwal — singer, storyteller, and a fellow traveller on this path.</p>
+    <button class="landing-cta" type="button" onclick="beginFromLanding()" data-i18n="landing_cta">BEGIN DAY 1 →</button>
+    <p class="landing-disclaimer" data-i18n="landing_disclaimer">This is a mindset practice, not financial advice. No income is promised — the change begins with how you see.</p>
+    <div class="landing-links">
+      <button class="landing-link" type="button" onclick="skipLanding()" data-i18n="landing_skip">Already started? Go to your journey</button>
+      <button class="landing-link" type="button" onclick="openPrivacy()" data-i18n="landing_privacy_link">Privacy &amp; Disclaimer</button>
+    </div>
+  </div>
+</div>
+
+<!-- PRIVACY & DISCLAIMER -->
+<div id="privacy-overlay" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+  <button class="about-close" type="button" aria-label="Close" onclick="closePrivacy()">
+    <svg viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18"/><line x1="6" y1="18" x2="18" y2="6"/></svg>
+  </button>
+  <div class="privacy-inner">
+    <h2 id="privacy-title" data-i18n="privacy_title">Privacy &amp; Disclaimer</h2>
+    <h3 data-i18n="privacy_data_h">Your data</h3>
+    <p data-i18n="privacy_data_p"></p>
+    <h3 data-i18n="privacy_what_h">What this is</h3>
+    <p data-i18n="privacy_what_p"></p>
+    <h3 data-i18n="privacy_support_h">Support contributions</h3>
+    <p data-i18n="privacy_support_p"></p>
+  </div>
+</div>
+
 
 <!-- HOME -->
 <div class="screen active" id="screen-home">
@@ -656,6 +743,7 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
   <div class="scroll">
     <div class="chat-area" id="chat-area"></div>
   </div>
+  <p class="coach-disclaimer" data-i18n="coach_disclaimer">Your Wealth Coach is an AI guide for reflection. It is not financial advice or therapy.</p>
   <div class="chat-bar">
     <textarea id="chat-input" rows="1" placeholder="Ask anything..."></textarea>
     <button class="send-btn" id="send-btn" onclick="sendChat()">
@@ -675,8 +763,8 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
   </div>
   <div class="scroll">
     <div class="j-wrap">
+      <div class="j-day-label" data-i18n="journal_hint">Day</div>
       <select class="j-select" id="j-select" onchange="loadEntry()"></select>
-      <p style="font-size:11px;color:#6e6356;letter-spacing:0.5px;margin:-6px 0 10px 2px;font-weight:400;">To change the day, click on the box above.</p>
       <textarea class="j-textarea" id="j-text" placeholder="What shifted in you today? What did you feel, notice, or release?"></textarea>
       <button class="j-save" onclick="saveEntry()">Save Entry</button>
     </div>
@@ -699,7 +787,7 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
   <div class="scroll">
     <div class="stat-grid" id="stat-grid"></div>
     <div class="heat-wrap">
-      <div class="sec-label" style="margin-bottom:12px">21-Day Map</div>
+      <div class="sec-label" style="margin-bottom:12px" data-i18n="heat_map_label">21-Day Map</div>
       <div class="heat-grid" id="heat-grid"></div>
     </div>
     <div class="progress-donate-wrap">
@@ -709,18 +797,19 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
         <p class="progress-donate-sub">Built with care, freely given. If this app has brought value to your life, you're welcome to support its journey in whatever way feels right.</p>
         <!-- UPI ID copy box -->
         <div class="upi-copy-wrap" id="upi-copy-wrap">
-          <div class="upi-copy-label">Pay via any UPI app</div>
+          <div class="upi-copy-label" data-i18n="upi_pay_any">Pay via any UPI app</div>
           <div class="upi-copy-row">
             <span class="upi-copy-id">rcoddy1180-2@okicici</span>
-            <button class="upi-copy-btn" onclick="copyUPIId()" id="upi-copy-btn">Copy</button>
+            <button class="upi-copy-btn" onclick="copyUPIId()" id="upi-copy-btn" data-i18n="upi_copy">Copy</button>
           </div>
-          <div class="upi-copy-hint">Copy this ID → open GPay / PhonePe / Paytm → paste & pay</div>
+          <div class="upi-copy-hint" data-i18n="upi_copy_hint">Copy this ID → open GPay / PhonePe / Paytm → paste &amp; pay</div>
         </div>
+        <p class="upi-voluntary" data-i18n="upi_voluntary">Voluntary support — not a purchase.</p>
         <p class="donate-thanks">Every contribution keeps this journey alive. Thank you 🙏</p>
       </div>
     </div>
     <div class="settings-wrap">
-      <div class="sec-label" style="margin-bottom:12px">Settings</div>
+      <div class="sec-label" style="margin-bottom:12px" data-i18n="settings_heading">Settings</div>
       <div class="settings-card">
         <div class="settings-row" id="install-row" onclick="onInstallClick()" style="display:none">
           <div class="settings-icon">
@@ -741,6 +830,19 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
           <div class="settings-text">
             <div class="settings-title" id="settings-about-title">About</div>
             <div class="settings-sub" id="settings-about-sub">The journey, the artist, share your thoughts</div>
+          </div>
+          <div class="settings-chevron">
+            <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+          </div>
+        </div>
+
+        <div class="settings-row" onclick="openPrivacy()">
+          <div class="settings-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="settings-text">
+            <div class="settings-title" data-i18n="settings_privacy_title">Privacy &amp; Disclaimer</div>
+            <div class="settings-sub" data-i18n="settings_privacy_sub">Your data, and what this journey is (and is not)</div>
           </div>
           <div class="settings-chevron">
             <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
@@ -795,15 +897,15 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
       <div class="m-meta" id="m-meta"></div>
       <div class="m-title" id="m-title"></div>
       <div class="section-block">
-        <div class="section-label">Today's Practice</div>
+        <div class="section-label" data-i18n="section_todays_practice">Today's Practice</div>
         <div class="practice-box" id="m-practice"></div>
       </div>
       <div class="section-block">
-        <div class="section-label">Affirmation</div>
+        <div class="section-label" data-i18n="section_affirmation">Affirmation</div>
         <div class="affirmation-box" id="m-aff"></div>
       </div>
       <div class="section-block">
-        <div class="section-label">Personal Insight</div>
+        <div class="section-label" data-i18n="section_personal_insight">Personal Insight</div>
         <div class="ai-box" id="m-ai-out">Tap below to receive your personal insight for today.</div>
         <button class="ai-btn" id="m-ai-btn" onclick="getInsight()">Receive Insight</button>
       </div>
@@ -961,8 +1063,8 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
     <div class="confirm-icon gold">
       <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg>
     </div>
-    <div class="confirm-title" style="font-size:20px;margin-bottom:6px">Pay via UPI</div>
-    <p class="confirm-sub" id="upi-amount-label" style="margin-bottom:20px">Choose your preferred app</p>
+    <div class="confirm-title" style="font-size:20px;margin-bottom:6px" data-i18n="upi_pay_title">Pay via UPI</div>
+    <p class="confirm-sub" id="upi-amount-label" style="margin-bottom:20px" data-i18n="upi_choose_app">Choose your preferred app</p>
     <div class="confirm-actions">
       <button class="upi-app-btn" onclick="payViaApp('gpay')">
         <span class="upi-app-icon" style="background:#1a73e8">G</span>
@@ -977,10 +1079,10 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
         Paytm
       </button>
       <button class="upi-app-btn" onclick="payViaApp('upi')">
-        <span class="upi-app-icon" style="background:#6e6356">↗</span>
-        Other UPI App
+        <span class="upi-app-icon" style="background:#a89a86">↗</span>
+        <span data-i18n="upi_other_app">Other UPI App</span>
       </button>
-      <button class="confirm-btn cancel" style="margin-top:4px" onclick="closeUPIChooser()">Cancel</button>
+      <button class="confirm-btn cancel" style="margin-top:4px" onclick="closeUPIChooser()" data-i18n="cancel">Cancel</button>
     </div>
   </div>
 </div>
@@ -1006,24 +1108,24 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
     <div class="confirm-icon gold">
       <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
     </div>
-    <div class="confirm-title">Install on iPhone</div>
-    <p class="confirm-sub">In a few taps, add Wealthy Within to your home screen for instant access &mdash; just like a native app.</p>
+    <div class="confirm-title" data-i18n="ios_install_title">Install on iPhone</div>
+    <p class="confirm-sub" data-i18n="ios_install_sub">In a few taps, add Wealthy Within to your home screen for instant access — just like a native app.</p>
     <div class="ios-steps">
       <div class="ios-step">
         <div class="ios-step-num">1</div>
-        <div class="ios-step-txt">Tap the <strong>Share</strong> icon <svg class="ios-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg> at the bottom of Safari.</div>
+        <div class="ios-step-txt" data-i18n="ios_step1">Tap the Share icon at the bottom of Safari.</div>
       </div>
       <div class="ios-step">
         <div class="ios-step-num">2</div>
-        <div class="ios-step-txt">Scroll down and tap <strong>Add to Home Screen</strong>.</div>
+        <div class="ios-step-txt" data-i18n="ios_step2">Scroll down and tap Add to Home Screen.</div>
       </div>
       <div class="ios-step">
         <div class="ios-step-num">3</div>
-        <div class="ios-step-txt">Tap <strong>Add</strong> in the top right. Done &mdash; the app is now on your home screen.</div>
+        <div class="ios-step-txt" data-i18n="ios_step3">Tap Add in the top right. Done — the app is now on your home screen.</div>
       </div>
     </div>
     <div class="confirm-actions">
-      <button class="confirm-btn cancel" onclick="closeIosInstall()">Got it</button>
+      <button class="confirm-btn cancel" onclick="closeIosInstall()" data-i18n="got_it">Got it</button>
     </div>
   </div>
 </div>
@@ -1033,15 +1135,15 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
   <div class="iap-sheet" role="dialog" aria-modal="true" aria-labelledby="iap-title-text">
     <div class="iap-handle"></div>
     <div class="iap-icon" aria-hidden="true">W</div>
-    <h3 class="iap-title" id="iap-title-text">Install Wealthy Within</h3>
-    <p class="iap-sub">Add this app to your home screen for the best experience.</p>
+    <h3 class="iap-title" id="iap-title-text" data-i18n="iap_title">Install Wealthy Within</h3>
+    <p class="iap-sub" data-i18n="iap_sub">Add this app to your home screen for the best experience.</p>
     <div class="iap-step">
       <div class="iap-share" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
       </div>
-      <div class="iap-step-text">Tap the <strong>Share</strong> icon below, then select <strong>&ldquo;Add to Home Screen&rdquo;</strong>.</div>
+      <div class="iap-step-text" data-i18n="iap_step">Tap the Share icon below, then select “Add to Home Screen”.</div>
     </div>
-    <button class="iap-btn" type="button" onclick="dismissIosAutoPrompt()">Got it</button>
+    <button class="iap-btn" type="button" onclick="dismissIosAutoPrompt()" data-i18n="got_it">Got it</button>
   </div>
 </div>
 
@@ -1053,35 +1155,35 @@ nav button.active::before{content:'';position:absolute;top:0;left:50%;transform:
     <div class="ep-handle"></div>
     <div class="ep-inner">
       <div class="ep-icon">✦</div>
-      <h3 class="ep-title">Day 1 Complete</h3>
-      <p class="ep-sub">Join a community of people on the same journey — stay inspired, share your shifts, and keep the momentum going.</p>
+      <h3 class="ep-title" data-i18n="ep_title">Day 1 Complete</h3>
+      <p class="ep-sub" data-i18n="ep_sub">Join a community of people on the same journey — stay inspired, share your shifts, and keep the momentum going.</p>
       <div id="ep-form">
         <!-- Primary CTA: WhatsApp -->
         <a class="ep-wa-btn" href="https://chat.whatsapp.com/DUnJautcEU87pYflgO9Pp9" target="_blank" rel="noopener" onclick="markCommunityJoined()">
           <svg class="ep-wa-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          Join the Community
+          <span data-i18n="ep_join">Join the Community</span>
         </a>
 
         <!-- Divider -->
         <div class="ep-divider">
           <div class="ep-divider-line"></div>
-          <div class="ep-divider-label">or get reminders via email</div>
+          <div class="ep-divider-label" data-i18n="ep_divider">or get reminders via email</div>
           <div class="ep-divider-line"></div>
         </div>
 
         <!-- Optional email section -->
-        <label class="ep-email-label" for="ep-email">Email address <span style="color:var(--muted);font-size:10px;">(optional)</span></label>
-        <input class="ep-input" id="ep-name" type="text" placeholder="Your name (optional)"/>
-        <input class="ep-input" id="ep-email" type="email" placeholder="your@email.com"/>
+        <label class="ep-email-label" for="ep-email" data-i18n="ep_email_label">Email address (optional)</label>
+        <input class="ep-input" id="ep-name" type="text" placeholder="Your name (optional)" data-i18n-ph="ep_name_ph"/>
+        <input class="ep-input" id="ep-email" type="email" placeholder="your@email.com" data-i18n-ph="ep_email_ph"/>
         <div id="ep-error" style="color:#c4687a;font-size:11px;margin:-6px 0 8px;min-height:14px;"></div>
-        <button class="ep-btn" id="ep-btn" onclick="submitEmail()">Get Email Reminders</button>
+        <button class="ep-btn" id="ep-btn" onclick="submitEmail()" data-i18n="ep_btn">Get Email Reminders</button>
 
-        <button class="ep-skip" onclick="skipEmail()">Maybe later</button>
+        <button class="ep-skip" onclick="skipEmail()" data-i18n="ep_skip">Maybe later</button>
       </div>
       <div id="ep-success" style="display:none;text-align:center;padding:10px 0;">
         <div style="font-size:28px;margin-bottom:8px;">🌟</div>
-        <div style="color:var(--gold2);font-size:15px;font-weight:500;">You're in! See you tomorrow.</div>
-        <div style="color:var(--muted2);font-size:12px;margin-top:4px;">Keep showing up — Day 2 awaits.</div>
+        <div style="color:var(--gold2);font-size:15px;font-weight:500;" data-i18n="ep_success">You're in! See you tomorrow.</div>
+        <div style="color:var(--muted2);font-size:12px;margin-top:4px;" data-i18n="ep_success_sub">Keep showing up — Day 2 awaits.</div>
       </div>
     </div>
   </div>
@@ -1166,7 +1268,7 @@ function renderChatHistory(){
 }
 
 function clearChat(){
-  if(!confirm('Clear all chat history?'))return;
+  if(!confirm(t('clear_chat_confirm')))return;
   chatHist=[];saveChat();renderChatHistory();toast(t('toast_chat_cleared'));
 }
 
@@ -1222,14 +1324,14 @@ function updateInstallRow(){
   if(deferredPrompt||isIos()){
     row.style.display='flex';
     const sub=document.getElementById('install-sub');
-    if(sub)sub.textContent=isIos()?'Tap to see how to add to your iPhone':'Add Wealthy Within to your home screen';
+    if(sub)sub.textContent=isIos()?t('install_ios_sub'):t('settings_install_sub');
   }else{
     row.style.display='none';
   }
 }
 window.addEventListener('beforeinstallprompt',e=>{
   e.preventDefault();deferredPrompt=e;
-  document.getElementById('install-bar').style.display='flex';
+  if(S.done[1])document.getElementById('install-bar').style.display='flex';
   updateInstallRow();
 });
 window.addEventListener('appinstalled',()=>{
@@ -1285,11 +1387,11 @@ function submitFeedback(e){
   const email=document.getElementById('fb-email').value.trim();
   const message=document.getElementById('fb-message').value.trim();
   const err=document.getElementById('fb-error');
-  if(!message){err.textContent='Please write a message before sending.';return;}
-  if(email&&!email.includes('@')){err.textContent='Please enter a valid email or leave it blank.';return;}
+  if(!message){err.textContent=t('fb_msg_error');return;}
+  if(email&&!email.includes('@')){err.textContent=t('fb_email_error');return;}
   err.textContent='';
   const btn=document.getElementById('fb-submit');
-  btn.textContent='Sending...';btn.disabled=true;
+  btn.textContent=t('fb_sending');btn.disabled=true;
   // Store locally so feedback is never lost even if network fails
   try{
     const existing=JSON.parse(localStorage.getItem('ww_feedback')||'[]');
@@ -1315,10 +1417,10 @@ function copyUPIId(){
   const id = 'rcoddy1180-2@okicici';
   navigator.clipboard.writeText(id).then(()=>{
     const btn = document.getElementById('upi-copy-btn');
-    if(btn){ btn.textContent='Copied!'; btn.classList.add('copied'); }
-    toast('UPI ID copied! Paste it in your payment app 🙏');
+    if(btn){ btn.textContent=t('upi_copied'); btn.classList.add('copied'); }
+    toast(t('upi_copied_toast'));
     setTimeout(()=>{
-      if(btn){ btn.textContent='Copy'; btn.classList.remove('copied'); }
+      if(btn){ btn.textContent=t('upi_copy'); btn.classList.remove('copied'); }
     }, 2500);
   }).catch(()=>{
     // Fallback for older browsers
@@ -1327,7 +1429,7 @@ function copyUPIId(){
     document.body.appendChild(el); el.select();
     document.execCommand('copy');
     document.body.removeChild(el);
-    toast('UPI ID copied! Paste it in your payment app 🙏');
+    toast(t('upi_copied_toast'));
   });
 }
 
@@ -1444,7 +1546,9 @@ function toggleDone(){
   toast(isDone?t('toast_complete',activeDay):t('toast_unmarked',activeDay));
   if(isDone&&Object.keys(S.done).length===21){
     setTimeout(()=>openCongratsPopup(),900);
-  } else if(isDone&&activeDay===1&&!S.emailCollected){
+  }
+  if(isDone&&activeDay===1&&deferredPrompt){document.getElementById('install-bar').style.display='flex';}
+  if(isDone&&activeDay===1&&!S.emailCollected){
     setTimeout(()=>{document.getElementById('email-popup').classList.add('open');pushNavState({popup:'email'});},800);
   }
 }
@@ -1530,7 +1634,7 @@ async function getInsight(){
   const btn=document.getElementById('m-ai-btn');
   const out=document.getElementById('m-ai-out');
   btn.disabled=true;btn.textContent=t('insight_loading');
-  out.textContent='\u2728 Connecting to your inner wisdom...';
+  out.textContent=t('insight_connecting');
   const isHindi=currentLang==='hi';
   const sysPrompt=isHindi
     ?'तुम "Wealthy Within" के भीतरी समृद्धि मार्गदर्शक हो \u2014 Kabeer Sabharwal द्वारा बनाई गई 21-दिन की mindset और abundance यात्रा। गर्मजोशी, गहराई और शांत अधिकार के साथ बोलो। आज के विशिष्ट अभ्यास को गहरा करने वाली 3-4 वाक्यों की निजी अंतर्दृष्टि दो। ठोस, सच्चे और प्रेरणादायक रहो। सिर्फ हिंदी में जवाब दो।'
@@ -1547,22 +1651,61 @@ async function getInsight(){
       })
     });
     const data=await res.json();
-    out.textContent=data.text||'No response. Please try again.';
-  }catch(e){out.textContent='Connection error. Please try again.';}
+    if(data.fallback||!data.text){showInsightFallback(d);}
+    else out.textContent=data.text;
+  }catch(e){showInsightFallback(d);}
   btn.disabled=false;btn.textContent=t('insight_btn');
 }
 
-/* ── CHAT ── */
-function qp(text){document.getElementById('chat-input').value=text;sendChat();}
+function showInsightFallback(d){
+  const out=document.getElementById('m-ai-out');
+  out.textContent=t('insight_fallback',d.practice);
+  const rb=document.createElement('button');
+  rb.className='retry-btn';rb.type='button';rb.textContent=t('coach_retry');
+  rb.onclick=function(){getInsight();};
+  out.appendChild(rb);
+}
 
-async function sendChat(){
+/* ── CHAT ── */
+function qp(text){
+  const hiMap={"Give me today's affirmation":'मुझे आज की पुष्टि दो','How is my progress?':'मेरी प्रगति कैसी है?','I need motivation':'मुझे प्रेरणा चाहिए','How do I overcome scarcity mindset?':'मैं कमी की मानसिकता से कैसे निकलूं?'};
+  document.getElementById('chat-input').value=(currentLang==='hi'&&hiMap[text])?hiMap[text]:text;
+  sendChat();
+}
+
+/* Daily Coach limit (client-side first layer of cost protection) */
+function coachLimitReached(){
+  try{
+    const today=new Date().toISOString().slice(0,10);
+    const rec=JSON.parse(localStorage.getItem('ww_coach_day')||'{}');
+    return rec.date===today&&(rec.count||0)>=20;
+  }catch(e){return false;}
+}
+function coachCountUp(){
+  try{
+    const today=new Date().toISOString().slice(0,10);
+    const rec=JSON.parse(localStorage.getItem('ww_coach_day')||'{}');
+    const count=(rec.date===today?(rec.count||0):0)+1;
+    localStorage.setItem('ww_coach_day',JSON.stringify({date:today,count:count}));
+  }catch(e){}
+}
+
+async function sendChat(retryMsg,fallbackDiv){
   const inp=document.getElementById('chat-input');
-  const msg=inp.value.trim();if(!msg)return;
+  const msg=(retryMsg||inp.value).trim();if(!msg)return;
+  const area=document.getElementById('chat-area');
+  if(coachLimitReached()){
+    const lim=document.createElement('div');lim.className='msg ai';lim.textContent=t('coach_limit');
+    area.appendChild(lim);area.scrollTop=area.scrollHeight;return;
+  }
+  coachCountUp();
   const btn=document.getElementById('send-btn');
   btn.disabled=true;inp.value='';inp.style.height='auto';
-  const area=document.getElementById('chat-area');
-  const uDiv=document.createElement('div');uDiv.className='msg user';uDiv.textContent=msg;area.appendChild(uDiv);
-  const lDiv=document.createElement('div');lDiv.className='msg ai loading';lDiv.textContent='Reflecting...';area.appendChild(lDiv);area.scrollTop=area.scrollHeight;
+  if(fallbackDiv&&fallbackDiv.parentNode)fallbackDiv.parentNode.removeChild(fallbackDiv);
+  if(!retryMsg){
+    const uDiv=document.createElement('div');uDiv.className='msg user';uDiv.textContent=msg;area.appendChild(uDiv);
+  }
+  const lDiv=document.createElement('div');lDiv.className='msg ai loading';lDiv.textContent=t('coach_reflecting');area.appendChild(lDiv);area.scrollTop=area.scrollHeight;
   const done=Object.keys(S.done).length;
   chatHist.push({role:'user',content:msg});
   try{
@@ -1574,15 +1717,31 @@ async function sendChat(){
       })
     });
     const data=await res.json();
-    const reply=data.text||'No response received.';
-    lDiv.className='msg ai';lDiv.textContent=reply;
-    chatHist.push({role:'assistant',content:reply});
-    if(chatHist.length>40)chatHist=chatHist.slice(-36);
-    saveChat();
-    const lbl=document.getElementById('chat-count-label');
-    if(lbl)lbl.textContent=Math.ceil(chatHist.length/2)+' messages saved';
-  }catch(e){lDiv.className='msg ai';lDiv.textContent='Connection error. Please try again.';}
+    if(data.fallback||!data.text){showCoachFallback(lDiv,msg);}
+    else{
+      lDiv.className='msg ai';lDiv.textContent=data.text;
+      chatHist.push({role:'assistant',content:data.text});
+      if(chatHist.length>40)chatHist=chatHist.slice(-36);
+      saveChat();
+      const lbl=document.getElementById('chat-count-label');
+      if(lbl)lbl.textContent=t('msg_saved',Math.ceil(chatHist.length/2));
+    }
+  }catch(e){showCoachFallback(lDiv,msg);}
   btn.disabled=false;area.scrollTop=area.scrollHeight;
+}
+
+function showCoachFallback(lDiv,msg){
+  /* Failed exchange is not saved to history, so retry starts clean */
+  if(chatHist.length&&chatHist[chatHist.length-1].role==='user'&&chatHist[chatHist.length-1].content===msg)chatHist.pop();
+  saveChat();
+  const days=getDays()||DAYS;
+  const curDay=Math.min(Object.keys(S.done).length+1,21);
+  lDiv.className='msg ai';
+  lDiv.textContent=t('coach_fallback',days[curDay-1].affirmation);
+  const rb=document.createElement('button');
+  rb.className='retry-btn';rb.type='button';rb.textContent=t('coach_retry');
+  rb.onclick=function(){sendChat(msg,lDiv);};
+  lDiv.appendChild(rb);
 }
 
 document.getElementById('chat-input').addEventListener('keydown',e=>{
@@ -1600,6 +1759,8 @@ document.addEventListener('keydown',e=>{
   const resetEl=document.getElementById('confirm-reset');
   const iosEl=document.getElementById('ios-install');
   const aboutEl=document.getElementById('about-overlay');
+  const privacyEl=document.getElementById('privacy-overlay');
+  if(privacyEl&&privacyEl.classList.contains('open')){closePrivacy();return;}
   if(aboutEl&&aboutEl.classList.contains('open')){closeAbout();return;}
   if(resetEl&&resetEl.classList.contains('open')){closeResetConfirm();return;}
   if(iosEl&&iosEl.classList.contains('open')){closeIosInstall();return;}
@@ -1666,10 +1827,10 @@ function submitEmail(){
   const name=document.getElementById('ep-name').value.trim();
   const email=document.getElementById('ep-email').value.trim();
   // Email is optional — if provided it must be valid
-  if(email&&!email.includes('@')){document.getElementById('ep-error').textContent='Please enter a valid email address.';return;}
+  if(email&&!email.includes('@')){document.getElementById('ep-error').textContent=t('ep_email_error');return;}
   document.getElementById('ep-error').textContent='';
   const btn=document.getElementById('ep-btn');
-  btn.textContent='Saving...';btn.disabled=true;
+  btn.textContent=t('ep_saving');btn.disabled=true;
   const sendData=()=>{
     S.emailCollected=true;save();
     document.getElementById('ep-success').style.display='block';
@@ -1710,7 +1871,7 @@ function dismissIosAutoPrompt(){
     const inStandalone=window.navigator.standalone===true;
     let alreadySeen=false;
     try{alreadySeen=localStorage.getItem('ww_ios_prompt_seen')==='1';}catch(e){}
-    if(!isIosDevice||!isSafari||inStandalone||alreadySeen)return;
+    if(!isIosDevice||!isSafari||inStandalone||alreadySeen||!S.done[1])return;
     setTimeout(function(){
       const el=document.getElementById('ios-auto-prompt');
       if(el)el.classList.add('open');
@@ -1718,10 +1879,28 @@ function dismissIosAutoPrompt(){
   }catch(e){}
 })();
 
+/* ── LANDING + PRIVACY ── */
+function maybeShowLanding(){
+  try{
+    if(!localStorage.getItem('ww_landing_seen')&&Object.keys(S.done).length===0){
+      document.getElementById('landing').classList.add('open');
+    }
+  }catch(e){}
+}
+function closeLanding(){
+  try{localStorage.setItem('ww_landing_seen','1');}catch(e){}
+  document.getElementById('landing').classList.remove('open');
+}
+function beginFromLanding(){closeLanding();openModal(1);}
+function skipLanding(){closeLanding();}
+function openPrivacy(){document.getElementById('privacy-overlay').classList.add('open');}
+function closePrivacy(){document.getElementById('privacy-overlay').classList.remove('open');}
+
 /* ── INIT ── */
 renderHome();
 renderChatHistory();
 applyLang();
+maybeShowLanding();
 </script>
 
 <script>
